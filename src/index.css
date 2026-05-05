@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Manrope:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-150: #FDDCE8;
+  --color-primary-200: #FBC8DA;
+  --color-primary-500: #F44B87;
+  --color-primary-600: #F0105E;
+  --color-primary-650: #D20D52;
+  
+  --color-neutral-900: #171A1F;
+  
+  --font-poppins: "Poppins", sans-serif;
+  --font-manrope: "Manrope", sans-serif;
+  
+  --radius-xl: 12px;
+  
+  --shadow-xs: 0px 0px 1px #171a1f26, 0px 0px 2px #171a1f33;
+}
+
+:root {
+  font-family: 'Manrope', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
